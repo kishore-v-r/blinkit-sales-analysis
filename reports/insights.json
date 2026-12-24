@@ -1,0 +1,35 @@
+{
+  "kpis": {
+    "records": 8523,
+    "total_sales": 1201681.49,
+    "avg_sales": 140.99,
+    "median_sales": 143.01,
+    "avg_rating": 3.97,
+    "unique_items": 1559,
+    "item_types": 16,
+    "outlets": 10,
+    "missing_weight_imputed": 1463,
+    "zero_visibility_fixed": 526
+  },
+  "top_item_type": {
+    "name": "Fruits and Vegetables",
+    "total_sales": 178124.08,
+    "share_pct": 14.82
+  },
+  "top_outlet_type": {
+    "name": "Supermarket Type1",
+    "total_sales": 787549.89,
+    "share_pct": 65.54
+  },
+  "top_tier": {
+    "name": "Tier 3",
+    "total_sales": 472133.03,
+    "share_pct": 39.29
+  },
+  "low_fat_share_pct": 64.6,
+  "corr_visibility_sales": -0.005,
+  "corr_weight_sales": 0.025,
+  "corr_rating_sales": 0.011,
+  "best_avg_rating_type": "Meat",
+  "best_avg_sales_type": "Household"
+}
