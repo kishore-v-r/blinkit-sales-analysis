@@ -1,0 +1,6 @@
+,Item Weight,Item Visibility,Sales,Rating,Outlet Establishment Year
+Item Weight,1.0,-0.019,0.025,0.002,-0.01
+Item Visibility,-0.019,1.0,-0.005,-0.002,-0.058
+Sales,0.025,-0.005,1.0,0.011,-0.001
+Rating,0.002,-0.002,0.011,1.0,0.0
+Outlet Establishment Year,-0.01,-0.058,-0.001,0.0,1.0
